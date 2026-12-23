@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ms">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Digital Portfolio</title>
+    <!-- Bootstrap 5.3.8 CDN: internet diperlukan untuk CSS dan JS. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <!-- Navigasi sama bagi semua halaman. Kekalkan pautan relatif. -->
+    <header class="site-header border-bottom">
+        <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+          <div class="container page-container">
+            <a class="navbar-brand fw-bold" href="index.html">Digital Portfolio<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto gap-md-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About &amp; Skills</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+          </div>
+        </nav>
+    </header>
+    <main id="main" class="flex-grow-1">
+        <section class="page-heading">
+            <div class="container page-container">
+                <h1 class="display-5 fw-bold">My Projects</h1>
+                <p class="lead text-secondary mb-0">Contoh projek pembelajaran. Gantikan dengan projek sebenar anda.</p>
+            </div>
+        </section>
+        <section class="section-space">
+            <div class="container page-container">
+                <!-- EDIT: Ubah tajuk, deskripsi, teknologi dan sumbangan projek.
+                     Untuk menambah projek, salin satu blok <article> bersama col.
+                     Letakkan pautan GitHub/demo hanya jika anda mempunyai URL public yang sesuai. -->
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-4">
+                        <article class="card project-card h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="project-type">WEB DEVELOPMENT</div>
+                                <h2 class="h4 fw-bold mt-3">Digital Portfolio</h2>
+                                <p class="text-secondary">Laman portfolio responsive yang memperkenalkan diri, kemahiran dan hasil kerja.</p>
+                                <p class="tech-line">HTML · CSS · Bootstrap</p>
+                                <a class="mt-auto project-link" href="index.html">View example</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="card project-card h-100">
+                            <div class="card-body p-4">
+                                <div class="project-type">APPLICATION</div>
+                                <h2 class="h4 fw-bold mt-3">Task List App</h2>
+                                <p class="text-secondary">Contoh projek aplikasi senarai tugasan dengan fungsi tambah dan tanda selesai.</p>
+                                <p class="tech-line mb-2">HTML · JavaScript</p>
+                                <p class="mb-0 small text-secondary">Sumbangan: reka bentuk dan fungsi interaktif.</p>
+                                <!-- Tambah link jika projek anda sudah tersedia:
+                                <a href="https://github.com/USERNAME/REPOSITORY">Source Code</a>
+                                -->
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="card project-card h-100">
+                            <div class="card-body p-4">
+                                <div class="project-type">GROUP PROJECT</div>
+                                <h2 class="h4 fw-bold mt-3">Web Information System</h2>
+                                <p class="text-secondary">Contoh projek laman maklumat menggunakan komponen UI dan kerja berkumpulan.</p>
+                                <p class="tech-line mb-2">Bootstrap · GitHub</p>
+                                <p class="mb-0 small text-secondary">Sumbangan: halaman maklumat dan code review.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer border-top mt-auto py-4">
+        <div class="container page-container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <span>Digital Portfolio &copy; <span id="year">2026</span></span>
+            <a href="index.html">Back to Home</a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
